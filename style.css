@@ -1,0 +1,141 @@
+@font-face {
+    font-family: MartianBold;
+    src: url("./assets/fonts/martian-mono/static/MartianMono-Bold.ttf");
+}
+
+@font-face {
+    font-family: MartianSemiBold;
+    src: url("./assets/fonts/martian-mono/static/MartianMono-SemiBold.ttf");
+}
+
+@font-face {
+    font-family: MartianRegular;
+    src: url("./assets/fonts/martian-mono/static/MartianMono-Regular.ttf");
+}
+
+@font-face {
+    font-family: InterBold;
+    src: url("./assets/fonts/inter/static/Inter_18pt-SemiBold.ttf");
+}
+
+@font-face {
+    font-family: InterRegular;
+    src: url("./assets/fonts/inter/static/Inter_18pt-Regular.ttf");
+}
+:root {
+    --color-neutral-900: #062630;
+    --color-neutral-700: #385159;
+    --color-neutral-200: #e6e1df;
+    --color-neutral-100: #faf5f3;
+    --color-white: #fff;
+    --color-salmon-500: #fea36f;
+    --color-salmon-100: #ffe2d1;
+    --color-salmon-50: #fff5ef;
+    --text-gradient: linear-gradient(107deg, #ff9a60 -11.37%, #062630 61.84%);
+    --gradient: linear-gradient(90deg, #ffe2d1 0%, #fff5ef 100%);
+
+    /* got the spacing from https://edesy.in/tools/spacing-scale-generator */
+    --space-0: 0;
+    --space-0_5: 0.125rem;
+    --space-1: 0.25rem;
+    --space-1_5: 0.375rem;
+    --space-2: 0.5rem;
+    --space-2_5: 0.625rem;
+    --space-3: 0.75rem;
+    --space-4: 1rem;
+    --space-5: 1.25rem;
+    --space-6: 1.5rem;
+    --space-8: 2rem;
+    --space-10: 2.5rem;
+    --space-12: 3rem;
+    --space-16: 4rem;
+    --space-20: 5rem;
+    --space-24: 6rem;
+    --space-32: 8rem;
+
+    --radius-4: 4px;
+    --radius-6: 6px;
+    --radius-8: 8px;
+    --radius-10: 10px;
+    --radius-12: 12px;
+    --radius-16: 16px;
+    --radius-20: 20px;
+    --radius-24: 24px;
+    --radius-full: 999px;
+
+    --ff-martian-bold: "MartianBold";
+    --ff-martian-semibold: "MartianSemiBold";
+    --ff-martian-regular: "MartianRegular";
+
+    --ff-inter-bold: "InterBold";
+    --ff-inter-regular: "InterRegular";
+}
+
+html {
+    font-size: 100%;
+}
+
+.title {
+    letter-spacing: -2px;
+    font-size: clamp(
+        2.375rem,
+        calc(1.83rem + 2.727vw),
+        3.875rem
+    ); /*https://clampcalculator.com/*/
+    font-family: var(--ff-martian-bold);
+}
+
+.second-title {
+    line-height: 1.3;
+    letter-spacing: -2px;
+    font-family: var(--ff-martian-semibold);
+    font-size: clamp(2.125rem, calc(1.761rem + 1.818vw), 3.125rem);
+}
+
+.third-title {
+    letter-spacing: -1px;
+    line-height: 1.3;
+    font-family: var(--ff-martian-semibold);
+    font-size: clamp(1.5rem, calc(1.273rem + 1.136vw), 2.125rem);
+}
+
+.fourth-title-bold {
+    letter-spacing: -1px;
+    line-height: 1.1;
+    font-family: var(--ff-martian-semibold);
+    font-size: 1.5rem;
+}
+
+.fourth-title-reg {
+    letter-spacing: -1px;
+    line-height: 1.1;
+    font-family: var(--ff-martian-regular);
+    font-size: 1.5rem;
+}
+
+.text-lead-reg {
+    font-family: var(--ff-inter-bold);
+    line-height: 1.4;
+    letter-spacing: -0.5px;
+    font-size: 1.25rem;
+}
+
+.text-lead-bold {
+    font-family: var(--ff-inter-bold);
+    line-height: 1.4;
+    letter-spacing: -0.5px;
+    font-size: 1.25rem;
+}
+
+.text-base {
+    font-size: 1rem;
+    line-height: 1.3;
+    letter-spacing: -1px;
+}
+
+.text-small {
+    line-height: 1.2;
+    font-family: var(--ff-martian-regular);
+    letter-spacing: -1px;
+    font-size: 0.875rem;
+}
