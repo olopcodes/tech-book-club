@@ -71,6 +71,12 @@
     --ff-inter-regular: "InterRegular";
 }
 
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
 html {
     font-size: 100%;
 }
@@ -94,6 +100,14 @@ img {
     max-width: 100%;
     object-fit: cover;
     display: block;
+}
+
+ul {
+    list-style: none;
+}
+
+section {
+    padding: var(--space-20) 0;
 }
 
 .title {
@@ -158,5 +172,110 @@ img {
     line-height: 1.2;
     font-family: var(--ff-martian-regular);
     letter-spacing: -1px;
-    font-size: 0.875rem;
+    font-size: 0.85rem;
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-10);
+    color: inherit;
+    font-family: var(--ff-martian-semibold);
+    text-transform: uppercase;
+    border: 2px solid var(--color-neutral-900);
+    border-radius: var(--radius-4);
+    padding: var(--space-2) var(--space-6);
+}
+
+.btn:hover,
+.btn:focus-visible {
+    /* background-color: var(--color-neutral-900);
+    color: var(--color-neutral-100); */
+    opacity: 0.7;
+}
+
+.btn:hover svg,
+.btn:focus-visible svg {
+    fill: var(--color-neutral-100);
+}
+
+.wrapper {
+    max-width: calc((1400 / 16) * 1rem);
+    padding-inline: var(--space-4);
+    width: 100%;
+    margin: 0 auto;
+}
+
+.text-gradient {
+    background: var(--text-gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+.reviews-box {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+}
+
+.reviews-box > img {
+    width: calc((120 / 16) * 1rem);
+}
+.reviews-box div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-1);
+}
+
+.reviews-box div p {
+    flex: 100%;
+}
+
+/* header */
+header {
+    padding: var(--space-4) 0;
+}
+
+/* hero */
+.hero {
+    /* background-color: green; */
+    background-image: url(./assets/images/pattern-dark-bg.svg), var(--gradient);
+    /* first declaration is for 1st image, 2nd is for the second one */
+    background-size: auto, cover;
+    background-repeat: repeat, no-repeat;
+    min-height: 80vh;
+    padding-block-start: var(--space-4);
+}
+
+.hero .wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-12);
+
+    @media (width >= calc(900 / 16 * 1rem)) {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+    }
+}
+
+.hero header {
+    flex: 100%;
+}
+
+.hero-text-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: self-start;
+    gap: var(--space-8);
+}
+
+.hero-img-content {
+    flex: 1;
+    overflow: hidden;
+    border-radius: var(--radius-6);
 }
