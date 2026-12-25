@@ -486,3 +486,23 @@ header {
     align-items: center;
     gap: var(--space-4);
 }
+
+/* review */
+.review {
+    text-align: center;
+    background-color: var(--color-neutral-200);
+}
+
+.review .wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-5);
+}
+.review-img-box {
+    display: flex;
+    justify-content: center;
+}
+
+.review blockquote p {
+    margin-bottom: var(--space-4);
+}
